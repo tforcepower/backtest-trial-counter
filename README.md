@@ -1,4 +1,4 @@
-# count-every-trial
+# backtest-trial-counter
 
 Your backtest looks great. How many versions did you try first? This repository shows, on random numbers, how pure noise produces winners, and gives you a small ledger that counts every try.
 
