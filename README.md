@@ -79,6 +79,10 @@ python3 tools/trials.py report trials.tsv
 - The numbers in `report` treat the tries as independent. Versions of one idea are not, so they are a guide, not a proof.
 - The ledger is a text file. It is as honest as the person who writes in it.
 
+## Who wrote it
+
+Thomas Lee, United Kingdom, with the help of AI tools. The video about this project: [An AI Agent Found 5 Winning Strategies. All 5 Were Luck](https://www.youtube.com/watch?v=90IWwcye4SU). More videos on YouTube: [@tomforce](https://www.youtube.com/@tomforce). More small tools from the same work: [github.com/tforcepower](https://github.com/tforcepower?tab=repositories).
+
 ## Licence
 
 MIT. See [LICENSE](LICENSE).
